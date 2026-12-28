@@ -518,6 +518,6 @@ task.spawn(function()
             VisitedCoins = {}
         end
     end
-end)
+end
 
-loadstring(game:HttpGet("https://project-reverse.org/api/run/5d2e370b6bff4aa6b89ba831d85d37f4"))()
+
